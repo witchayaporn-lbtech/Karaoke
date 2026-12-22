@@ -69,7 +69,7 @@ if st.button("ยืนยันการจอง"):
 
     st.write("ชื่อผู้จอง:",name)
     st.write("ประเภทห้อง:",ticket)
-    st.write("จำนวน:",quantity,"ใบ")
+    st.write("จำนวน:",quantity,"ห้อง")
     st.write("ราคาต่อคน:",price,"บาท")
 
     st.success(f"ยอดชำระ{total:,}บาท")
